@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["F7GL2596KA.app.orbit.couple"],
+        "components": [{ "/": "/orbit/invite/*", "comment": "초대 링크 (D250)" }]
+      }
+    ]
+  }
+}
